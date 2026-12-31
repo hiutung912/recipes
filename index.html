@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>今晚食乜餸</title>
+<style>body{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:0;background:#fff7f8;color:#333}header{background:#ff8fab;color:#fff;padding:20px;text-align:center}h1{margin:0;font-size:28px}.bar{position:sticky;top:0;background:#fff;padding:12px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;box-shadow:0 2px 8px #0001}button{border:1px solid #ff8fab;background:#fff;color:#d6336c;border-radius:999px;padding:8px 16px;font-size:16px}button.on{background:#ff8fab;color:#fff}input{flex:1;min-width:180px;padding:10px 14px;border-radius:999px;border:1px solid #ddd;font-size:16px}main{max-width:900px;margin:auto;padding:16px;display:grid;gap:20px}.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px #0001}.card img{width:100%;height:260px;object-fit:cover}.body{padding:18px}h2{margin:0 0 6px}.meta{color:#888}li{margin:6px 0;font-size:17px;line-height:1.5}iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}a{color:#d6336c}</style></head>
+<body><header><h1>🍳 今晚食乜餸</h1><p>Resep / Recipes / 食譜</p></header>
+<div class="bar"><button data-l="id">Bahasa Indonesia</button><button data-l="zh">繁體中文</button><button data-l="en">English</button><input id="q" placeholder="Search / Cari / 搜尋"></div>
+<main id="list">Loading…</main>
+<script>
+let lang=localStorage.lang||'id',data=[];
+const T={id:{ing:'Bahan',steps:'Cara memasak',notes:'Catatan',src:'Sumber'},zh:{ing:'材料',steps:'步驟',notes:'備註',src:'來源'},en:{ing:'Ingredients',steps:'Steps',notes:'Notes',src:'Source'}};
+function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){document.querySelectorAll('button[data-l]').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
+const q=document.getElementById('q').value.toLowerCase();
+document.getElementById('list').innerHTML=data.filter(r=>JSON.stringify(r).toLowerCase().includes(q)).map(r=>`
+<article class="card">${r.imageUrl?`<img src="${esc(r.imageUrl)}" alt="">`:''}<div class="body">
+<h2>${esc(r.title[lang])}</h2><p>${esc(r.description[lang])}</p><p class="meta">👥 ${esc(r.servings[lang])} · ⏱ ${esc(r.time[lang])}</p>
+<h3>${T[lang].ing}</h3><ul>${r.ingredients.map(i=>`<li>${esc(i[lang])}</li>`).join('')}</ul>
+<h3>${T[lang].steps}</h3><ol>${r.steps.map(s=>`<li>${esc(s[lang])}</li>`).join('')}</ol>
+${r.notes.length?`<h3>${T[lang].notes}</h3><ul>${r.notes.map(n=>`<li>${esc(n[lang])}</li>`).join('')}</ul>`:''}
+${r.youtubeId?`<iframe src="https://www.youtube.com/embed/${esc(r.youtubeId)}" allowfullscreen loading="lazy"></iframe>`:''}
+<p><a href="${esc(r.sourceUrl)}" target="_blank" rel="noopener">${T[lang].src}</a></p>
+</div></article>`).join('')||'<p>No recipes found.</p>'}
+document.querySelectorAll('button[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;localStorage.lang=lang;render()});
+document.getElementById('q').oninput=render;
+fetch('recipes.json?v='+Date.now()).then(r=>r.json()).then(j=>{data=j.recipes;render()}).catch(e=>{document.getElementById('list').textContent='Failed to load recipes.json'});
+</script></body></html>

@@ -1,0 +1,257 @@
+{
+  "recipes": [
+    {
+      "id": 2,
+      "title": {
+        "zh": "茄汁肉碎炒蘑菇",
+        "en": "Minced Pork and Mushrooms in Tomato Sauce",
+        "id": "Daging Babi Cincang dan Jamur Saus Tomat"
+      },
+      "description": {
+        "zh": "快手家常菜，配白飯或拌麵。",
+        "en": "Quick home-style dish, serve with rice or noodles.",
+        "id": "Masakan rumahan cepat, sajikan dengan nasi atau mi."
+      },
+      "category": {
+        "zh": "主菜",
+        "en": "Main dish",
+        "id": "Hidangan utama"
+      },
+      "servings": {
+        "zh": "1-2 人份",
+        "en": "1-2 servings",
+        "id": "1-2 porsi"
+      },
+      "time": {
+        "zh": "約 15-30 分鐘",
+        "en": "About 15-30 minutes",
+        "id": "Sekitar 15-30 menit"
+      },
+      "imageUrl": "https://img.cook1cook.com/webp/800x0/q80/upload/cover/202612/72/mxnseyy8-09944296_1200x896.jpg",
+      "sourceUrl": "https://hk.news.yahoo.com/快手家常茄汁肉碎炒蘑菇-180002478.html",
+      "youtubeId": "",
+      "youtubeUrl": "",
+      "tags": [
+        "蘑菇",
+        "肉碎",
+        "茄汁",
+        "送飯"
+      ],
+      "ingredients": [
+        {
+          "zh": "豬肉碎 200 克（半肥瘦）",
+          "en": "Minced pork 200 g (semi-fatty)",
+          "id": "Daging babi cincang 200 g (setengah berlemak)"
+        },
+        {
+          "zh": "新鮮白蘑菇 200 克",
+          "en": "Fresh white mushrooms 200 g",
+          "id": "Jamur putih segar 200 g"
+        },
+        {
+          "zh": "洋蔥 半個",
+          "en": "Onion 1/2",
+          "id": "Bawang bombai 1/2"
+        },
+        {
+          "zh": "蒜頭 2 瓣",
+          "en": "Garlic 2 cloves",
+          "id": "Bawang putih 2 siung"
+        },
+        {
+          "zh": "蔥花 適量",
+          "en": "Chopped spring onion, to taste",
+          "id": "Daun bawang cincang secukupnya"
+        },
+        {
+          "zh": "醃料：生抽 5 ml、砂糖 2.5 ml、粟粉 5 ml、麻油 2.5 ml、胡椒粉少許",
+          "en": "Marinade: light soy sauce 5 ml, sugar 2.5 ml, cornflour 5 ml, sesame oil 2.5 ml, a little pepper",
+          "id": "Bumbu rendaman: kecap asin 5 ml, gula 2.5 ml, tepung maizena 5 ml, minyak wijen 2.5 ml, sedikit merica"
+        },
+        {
+          "zh": "調味：茄汁 45 ml、砂糖 5 ml、生抽 5 ml、清水 50 ml、粟粉水適量",
+          "en": "Sauce: ketchup 45 ml, sugar 5 ml, light soy sauce 5 ml, water 50 ml, cornflour slurry as needed",
+          "id": "Saus: saus tomat 45 ml, gula 5 ml, kecap asin 5 ml, air 50 ml, larutan maizena secukupnya"
+        }
+      ],
+      "steps": [
+        {
+          "zh": "肉碎加醃料拌勻，醃約 10 分鐘。",
+          "en": "Mix pork with marinade, rest 10 minutes.",
+          "id": "Campur daging dengan bumbu, diamkan 10 menit."
+        },
+        {
+          "zh": "蘑菇抹淨去蒂切片；洋蔥切粒，蒜頭切蓉。",
+          "en": "Wipe mushrooms, remove stems and slice; dice onion, mince garlic.",
+          "id": "Lap jamur, buang batang dan iris; potong bawang, cincang bawang putih."
+        },
+        {
+          "zh": "茄汁、砂糖、生抽與清水調成醬汁。",
+          "en": "Mix ketchup, sugar, soy sauce and water.",
+          "id": "Campur saus tomat, gula, kecap dan air."
+        },
+        {
+          "zh": "熱鑊下油，爆香蒜蓉和洋蔥至半透明。",
+          "en": "Heat oil, fry garlic and onion until translucent.",
+          "id": "Panaskan minyak, tumis bawang putih dan bombai hingga transparan."
+        },
+        {
+          "zh": "加入肉碎，中大火撥散炒至轉白微焦。",
+          "en": "Add pork, stir-fry over medium-high heat until white and lightly browned.",
+          "id": "Masukkan daging, tumis api sedang-besar hingga putih dan sedikit kecokelatan."
+        },
+        {
+          "zh": "加入蘑菇翻炒約 3 分鐘至略軟。",
+          "en": "Add mushrooms, stir-fry about 3 minutes until softened.",
+          "id": "Masukkan jamur, tumis sekitar 3 menit hingga layu."
+        },
+        {
+          "zh": "倒入醬汁煮滾，中火煮約 3 分鐘入味。",
+          "en": "Pour in sauce, bring to boil, simmer 3 minutes.",
+          "id": "Tuang saus, didihkan, masak 3 menit."
+        },
+        {
+          "zh": "分次加粟粉水勾芡，熄火灑蔥花拌勻上碟。",
+          "en": "Thicken with cornflour slurry, turn off heat, add spring onion and serve.",
+          "id": "Kentalkan dengan larutan maizena, matikan api, taburi daun bawang dan sajikan."
+        }
+      ],
+      "notes": [
+        {
+          "zh": "份量已轉做 ml（1 茶匙 = 5 ml，1 湯匙 = 15 ml）。",
+          "en": "Quantities converted to ml (1 tsp = 5 ml, 1 tbsp = 15 ml).",
+          "id": "Takaran diubah ke ml (1 sdt = 5 ml, 1 sdm = 15 ml)."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": {
+        "zh": "粟米雞粒",
+        "en": "Sweet Corn with Diced Chicken",
+        "id": "Ayam Potong Dadu dengan Jagung Manis"
+      },
+      "description": {
+        "zh": "港式家常菜，忌廉粟米配嫩滑雞粒同蛋花，送飯一流。",
+        "en": "Hong Kong home-style creamed corn with tender diced chicken and egg ribbons, great with rice.",
+        "id": "Masakan rumahan Hong Kong: jagung krim dengan ayam dadu lembut dan telur, enak dimakan dengan nasi."
+      },
+      "category": {
+        "zh": "主菜",
+        "en": "Main dish",
+        "id": "Hidangan utama"
+      },
+      "servings": {
+        "zh": "3–4 人份",
+        "en": "Serves 3–4",
+        "id": "Untuk 3–4 orang"
+      },
+      "time": {
+        "zh": "約 15 分鐘",
+        "en": "About 15 minutes",
+        "id": "Sekitar 15 menit"
+      },
+      "imageUrl": "https://i.ytimg.com/vi/UDkgHrANw1M/hqdefault.jpg",
+      "sourceUrl": "https://youtu.be/UDkgHrANw1M?si=bxhYd7I5Ty_ttLK2",
+      "youtubeId": "UDkgHrANw1M",
+      "youtubeUrl": "https://youtu.be/UDkgHrANw1M?si=bxhYd7I5Ty_ttLK2",
+      "tags": [
+        "粟米",
+        "雞",
+        "送飯",
+        "便當"
+      ],
+      "ingredients": [
+        {
+          "zh": "忌廉粟米 1 罐",
+          "en": "1 can cream-style sweet corn",
+          "id": "1 kaleng jagung manis krim (cream style)"
+        },
+        {
+          "zh": "雞髀 ½ 件，切粒",
+          "en": "½ chicken thigh, diced",
+          "id": "½ paha ayam, potong dadu"
+        },
+        {
+          "zh": "雞蛋 1 隻",
+          "en": "1 egg",
+          "id": "1 butir telur"
+        },
+        {
+          "zh": "水 125 ml",
+          "en": "125 ml water",
+          "id": "125 ml air"
+        },
+        {
+          "zh": "油 10 ml",
+          "en": "10 ml oil",
+          "id": "10 ml minyak"
+        },
+        {
+          "zh": "醃料：鹽 1.25 ml、糖 1.25 ml、粟粉 2.5 ml",
+          "en": "Marinade: 1.25 ml salt, 1.25 ml sugar, 2.5 ml cornstarch",
+          "id": "Bumbu rendaman: 1,25 ml garam, 1,25 ml gula, 2,5 ml tepung maizena"
+        },
+        {
+          "zh": "調味：鹽 2.5 ml、白胡椒粉適量",
+          "en": "Seasoning: 2.5 ml salt, white pepper to taste",
+          "id": "Bumbu: 2,5 ml garam, lada putih secukupnya"
+        },
+        {
+          "zh": "蛋液：鹽 0.6 ml",
+          "en": "For egg: 0.6 ml salt",
+          "id": "Untuk telur: 0,6 ml garam"
+        },
+        {
+          "zh": "獻芡：粟粉 2.5 ml + 水 5 ml",
+          "en": "Slurry: 2.5 ml cornstarch + 5 ml water",
+          "id": "Pengental: 2,5 ml tepung maizena + 5 ml air"
+        }
+      ],
+      "steps": [
+        {
+          "zh": "雞蛋加 0.6 ml 鹽打勻；雞粒加醃料拌勻。",
+          "en": "Beat egg with 0.6 ml salt; mix chicken with marinade.",
+          "id": "Kocok telur dengan 0,6 ml garam; campur ayam dengan bumbu rendaman."
+        },
+        {
+          "zh": "熱鑊下 10 ml 油，倒入忌廉粟米同 125 ml 水，加調味煮滾。",
+          "en": "Heat 10 ml oil, add creamed corn and 125 ml water, season and bring to boil.",
+          "id": "Panaskan 10 ml minyak, masukkan jagung krim dan 125 ml air, bumbui, didihkan."
+        },
+        {
+          "zh": "雞粒平鋪放入，唔好攪，煮 1 分鐘；輕輕攪拌，再煮約 1 分鐘至全熟。",
+          "en": "Spread chicken in, do not stir, cook 1 minute; stir gently, cook about 1 more minute until done.",
+          "id": "Masukkan ayam merata, jangan diaduk, masak 1 menit; aduk perlahan, masak ±1 menit sampai matang."
+        },
+        {
+          "zh": "倒入粟粉水獻芡，炒至濃稠，熄火。",
+          "en": "Add slurry, stir until thickened, turn off heat.",
+          "id": "Masukkan pengental, aduk sampai kental, matikan api."
+        },
+        {
+          "zh": "均勻倒入蛋液，等 30 秒凝固，輕輕攪拌成蛋花，上碟。",
+          "en": "Pour egg evenly, wait 30 seconds to set, stir gently into ribbons, serve.",
+          "id": "Tuang telur merata, tunggu 30 detik sampai set, aduk perlahan, sajikan."
+        }
+      ],
+      "notes": [
+        {
+          "zh": "要用忌廉粟米，唔好用水浸粟米粒罐頭。",
+          "en": "Use cream-style corn, not canned kernels in water.",
+          "id": "Pakai jagung krim (cream style), bukan jagung biji kalengan dalam air."
+        },
+        {
+          "zh": "雞髀可以改用雞柳或者豬肉。",
+          "en": "Chicken thigh can be swapped for tenderloin or pork.",
+          "id": "Paha ayam bisa diganti ayam fillet (tenderloin) atau daging babi."
+        },
+        {
+          "zh": "份量已換算做 ml（1 茶匙 = 5 ml）；半碗水約 125 ml。",
+          "en": "Quantities converted to ml (1 tsp = 5 ml); half a bowl of water ≈ 125 ml.",
+          "id": "Takaran diubah ke ml (1 sdt = 5 ml); setengah mangkuk air ≈ 125 ml."
+        }
+      ]
+    }
+  ]
+}
