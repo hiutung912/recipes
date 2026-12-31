@@ -14,17 +14,6 @@ const list=document.getElementById('list');
 if(selected!==null){const r=data[selected];list.innerHTML=`<button class="back" onclick="selected=null;render()">← ${lang==='id'?'Kembali':lang==='zh'?'返回':'Back'}</button><article class="card">${r.imageUrl?`<img src="${esc(r.imageUrl)}" alt="">`:''}<div class="body"><h2>${esc(r.title[lang])}</h2><p>${esc(r.description[lang])}</p><p class="meta">👥 ${esc(r.servings[lang])} · ⏱ ${esc(r.time[lang])}</p><h3>${T[lang].ing}</h3><ul>${r.ingredients.map(i=>`<li>${esc(i[lang])}</li>`).join('')}</ul><h3>${T[lang].steps}</h3><ol>${r.steps.map(x=>`<li>${esc(x[lang])}</li>`).join('')}</ol>${r.notes.length?`<h3>${T[lang].notes}</h3><ul>${r.notes.map(n=>`<li>${esc(n[lang])}</li>`).join('')}</ul>`:''}${r.youtubeId?`<iframe src="https://www.youtube.com/embed/${esc(r.youtubeId)}" allowfullscreen loading="lazy"></iframe>`:''}<p><a href="${esc(r.sourceUrl)}" target="_blank" rel="noopener">${T[lang].src}</a></p></div></article>`;window.scrollTo(0,0);return}
 const items=data.map((r,i)=>({r,i})).filter(({r})=>JSON.stringify(r).toLowerCase().includes(q));
 list.innerHTML='<div class="grid">'+items.map(({r,i})=>`<button class="tile" onclick="selected=${i};render()">${r.imageUrl?`<img src="${esc(r.imageUrl)}" alt="">`:''}<h2>${esc(r.title[lang])}</h2></button>`).join('')+'</div>'||'<p>No recipes found.</p>'}
-document.querySelectorAll('button[data-l]').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
-const q=document.getElementById('q').value.toLowerCase();
-document.getElementById('list').innerHTML=data.filter(r=>JSON.stringify(r).toLowerCase().includes(q)).map(r=>`
-<article class="card">${r.imageUrl?`<img src="${esc(r.imageUrl)}" alt="">`:''}<div class="body">
-<h2>${esc(r.title[lang])}</h2><p>${esc(r.description[lang])}</p><p class="meta">👥 ${esc(r.servings[lang])} · ⏱ ${esc(r.time[lang])}</p>
-<h3>${T[lang].ing}</h3><ul>${r.ingredients.map(i=>`<li>${esc(i[lang])}</li>`).join('')}</ul>
-<h3>${T[lang].steps}</h3><ol>${r.steps.map(s=>`<li>${esc(s[lang])}</li>`).join('')}</ol>
-${r.notes.length?`<h3>${T[lang].notes}</h3><ul>${r.notes.map(n=>`<li>${esc(n[lang])}</li>`).join('')}</ul>`:''}
-${r.youtubeId?`<iframe src="https://www.youtube.com/embed/${esc(r.youtubeId)}" allowfullscreen loading="lazy"></iframe>`:''}
-<p><a href="${esc(r.sourceUrl)}" target="_blank" rel="noopener">${T[lang].src}</a></p>
-</div></article>`).join('')||'<p>No recipes found.</p>'}
 document.querySelectorAll('button[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;localStorage.lang=lang;render()});
 document.getElementById('q').oninput=render;
 fetch('recipes.json?v='+Date.now()).then(r=>r.json()).then(j=>{data=j.recipes;render()}).catch(e=>{document.getElementById('list').textContent='Failed to load recipes.json'});
